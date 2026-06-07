@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Harini Portfolio</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+    text-align:center;
+}
+header{
+    background:green;
+    color:white;
+    padding:20px;
+}
+section{
+    margin:20px;
+}
+button{
+    background:green;
+    color:white;
+    padding:10px;
+    border:none;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Santhosh</h1>
+    <p>Full Stack Web Development Intern</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>I am a CSE student interested in Web Development and Python.</p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <p>HTML, CSS, JavaScript, Python</p>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <p>Portfolio Website</p>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <button onclick="showMessage()">Contact Me</button>
+    <p id="msg"></p>
+</section>
+
+<script>
+function showMessage(){
+    document.getElementById("msg").innerHTML =
+    "Thank you for visiting my portfolio!";
+}
+</script>
+
+</body>
+</html>
